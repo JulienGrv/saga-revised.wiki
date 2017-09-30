@@ -1,5 +1,3 @@
-# GM Commands
-
 * !pos
 * !who
 * !warptomap
